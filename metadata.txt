@@ -1,0 +1,18 @@
+[general]
+name=KC 點號查詢工具
+qgisMinimumVersion=3.0
+description=快速查詢圖根點與補點屬性資料，支援點號搜尋與地圖定位
+version=1.0.0
+author=weihan chen
+email=chenweihanfool@gmail.com
+about=提供 GUI 圖形介面，讓使用者能根據點號快速查詢圖根點（n_kc_ctl）、補點（kc_pt）等圖層的屬性資料，並能在地圖上定位顯示。
+
+tracker=
+repository=
+hasProcessingProvider=no
+tags=query,point,attribute,圖根點,補點
+homepage=
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
